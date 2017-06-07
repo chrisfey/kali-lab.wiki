@@ -38,4 +38,4 @@ one ip address for each vulnerable machine and kali
 
 ## Extensions
 
-[Intro to Nmap + Metasploit](intro-nmap-metasploit)
+[](intro-nmap-metasploit)
