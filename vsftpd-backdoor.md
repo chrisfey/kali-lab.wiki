@@ -1,6 +1,7 @@
 # vsftpd backdoor
 
 ## Pre requisites
+[Intro to Nmap and Metasploit](intro-nmap-metasploit)
 
 ## Intro
 
