@@ -15,7 +15,7 @@ can be chained together to devastating effect.
 Before you start you should have completed the [lab setup](lab-setup)
 
 The first module you should start with is
-[Intro to Nmap + Metasploit](nmap-metasploit-intro), you will see at the
+[Intro to Nmap + Metasploit](intro-nmap-metasploit), you will see at the
 bottom that there are several modules you can move on to after this in
 the extensions section
 
