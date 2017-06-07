@@ -37,5 +37,5 @@ nailed it
 
 ## Extensions
 
-[Windows Privelige Escalation](windows-privilige-escalation)
+[Windows Privilege Escalation](windows-privilege-escalation)
 
