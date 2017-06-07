@@ -1,6 +1,6 @@
 
 
-# Hack Lab
+# Kali Lab
 MORE INTRO, what is this lab about?
 
 
