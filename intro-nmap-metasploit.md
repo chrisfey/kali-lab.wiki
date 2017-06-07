@@ -1,7 +1,7 @@
 # Intro to kali, nmap and metasploit
 
 ## Pre requisites
-Make sure you have completed [lab setup](../lab-setup)
+Make sure you have completed [lab setup](lab-setup)
 
 ## Intro
 This module explains some basic usage of nmap, a port scanning tool. It
