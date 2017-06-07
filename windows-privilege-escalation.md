@@ -1,4 +1,4 @@
-# Windows privilige escalation
+# Windows privilege escalation
 
 ## Pre requisites
 
@@ -8,9 +8,9 @@
 
 ## Activity
 
-escalate priviliges
+escalate privileges
 -------------------
-On windows machines we can often use meterpreter to escalate priveleiges to the system user, just type getsystem
+On windows machines we can often use meterpreter to escalate privileges to the system user, just type getsystem
 
 getsystem
 
