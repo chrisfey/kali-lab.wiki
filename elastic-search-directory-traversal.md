@@ -1,6 +1,7 @@
 # Elastic search steal files with directory traversal
 
 ## Pre requisites
+[Intro to Nmap and Metasploit](intro-nmap-metasploit)
 
 ## Intro
 
