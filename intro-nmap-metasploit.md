@@ -61,7 +61,9 @@ the -R switch will also work
 ## Extensions
 
 [Vsftpd Backdoor](vsftpd-backdoor)
+
 [Elastic Search Directory Traversal](elastic-search-directory-traversal)
+
 [Samba usermap remote command execution](samba-usermap-remote-command-ex)
 
 
