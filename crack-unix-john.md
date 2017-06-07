@@ -1,0 +1,9 @@
+# Crack weak unix password hashes (shadow files) with John the ripper
+
+## Pre requisites
+
+## Intro
+
+## Activity
+
+## Extensions
