@@ -7,7 +7,7 @@
 
 ## Activity
 
-`use auxillary/scanner/http/elasticsearch_traversal`
+    use auxillary/scanner/http/elasticsearch_traversal
 
 # Needs to be url encoded because this is a http directory traversal hack
 
