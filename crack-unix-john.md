@@ -5,5 +5,6 @@
 ## Intro
 
 ## Activity
-
+Exit msfconsole
+    exit
 ## Extensions

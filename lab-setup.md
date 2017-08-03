@@ -25,16 +25,12 @@ setup a
 
 run `ifconfig` on each machine to get their ip addresses - note these down
 
-
-
 ### Verify your setup
 Confirm your isolated network is isolated use nmap to ping, the results should be:
 192.168.99.1 - the virtual box adapter
 192.168.99.6 - virtualbox dhcp server
 one ip address for each vulnerable machine and kali
 `nmap -sP 192.168.99.*`
-
-
 
 ## Extensions
 
