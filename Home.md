@@ -1,10 +1,7 @@
 
 
 # Kali Lab
-MORE INTRO, what is this lab about?
 
-
-## Structure
 This lab is split into different modules, each module demonstrates the
 use of a different technique or exploit. A module may have a dependency
 on a previous module and so you should complete any modules listed as a
