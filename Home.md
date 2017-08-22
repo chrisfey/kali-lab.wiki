@@ -16,7 +16,3 @@ The first module you should start with is
 bottom that there are several modules you can move on to after this in
 the extensions section
 
-
-If you're interested in how I set this up and where everything came from
-go here after the lab [setup from scratch](wiki/long-setup), don't
-bother looking at this during the lab as it will be a waste of time.
