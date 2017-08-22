@@ -8,10 +8,6 @@ Kali image -
 Metasploitable2 image -
 UltimateLAMP-0.2.zip
 
-
-Convert the kali vmware image to virtualbox
-VBoxManage clonehd Metasploitable.vmdk Metasploitable2-Linux.vdi -format VDI
-
 Create the kali VM
 sudo apt-get upgrade
 
@@ -29,12 +25,12 @@ Metasploitable 2
 ----------------
 - download from rapid 7
 - convert from vmware to virtualbox
-- VBoxManage clonehd Metasploitable.vmdk Metasploitable2-Linux.vdi -format VDI*.vmdk
+- VBoxManage clonehd Metasploitable.vmdk Metasploitable2-Linux.vdi -format VDI
 
 
 
 Links and resources used to produce this lab
 ============================================
-http://raidersec.blogspot.ch/2013/01/cracking-unix-passwords-with-john.html
-https://null-byte.wonderhowto.com/how-to/upgrade-normal-command-shell-metasploit-meterpreter-0166013/
-https://information.rapid7.com/metasploitable-download.html
+- http://raidersec.blogspot.ch/2013/01/cracking-unix-passwords-with-john.html
+- https://null-byte.wonderhowto.com/how-to/upgrade-normal-command-shell-metasploit-meterpreter-0166013/
+- https://information.rapid7.com/metasploitable-download.html
