@@ -1,7 +1,7 @@
 # vsftpd backdoor
 
 ## Pre requisites
-[Intro to Nmap and Metasploit](Nmap-port-scanning-and-banner-grabbing)
+[Metasploit](metasploit)
 
 ## Intro
 
