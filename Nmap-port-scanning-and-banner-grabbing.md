@@ -1,4 +1,4 @@
-# Nmap Port scanning and banner grabbing
+# Nmap port scanning and banner grabbing
 
 ## Pre requisites
 Make sure you have completed [lab setup](lab-setup)
