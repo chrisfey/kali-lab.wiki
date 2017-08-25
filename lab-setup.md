@@ -46,4 +46,4 @@ This is our first piece of reconnaissance **note these IP addresses down, we wil
 
 ## Extensions
 
-[Nmap port scanning and banner grabbing](Nmap port scanning and banner grabbing)
+[Nmap port scanning and banner grabbing](Nmap-port-scanning-and-banner-grabbing)
