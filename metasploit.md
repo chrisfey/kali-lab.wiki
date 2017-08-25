@@ -1,5 +1,11 @@
 # Metasploit
 
+## Pre requisites
+Make sure you have completed [Nmap port scanning and banner grabbing](nmap)
+
+## Intro
+
+## Activity
 
 metasploit setup and database
 =============================
