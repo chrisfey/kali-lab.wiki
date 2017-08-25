@@ -1,7 +1,7 @@
 # Metasploit
 
 ## Pre requisites
-Make sure you have completed [Nmap port scanning and banner grabbing](nmap)
+Make sure you have completed [Nmap port scanning and banner grabbing](Nmap-port-scanning-and-banner-grabbing)
 
 ## Intro
 
