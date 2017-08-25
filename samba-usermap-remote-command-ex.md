@@ -1,7 +1,7 @@
 # Samba usermap remote command execution
 
 ## Pre requisites
-[Intro to Nmap and Metasploit](intro-nmap-metasploit)
+[Metasploit](metasploit)
 ## Intro
 
 ## Activity
