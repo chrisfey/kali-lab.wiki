@@ -3,11 +3,6 @@
 ## Pre requisites
 None this is the first step
 
-## Intro
-During this tutorial we will build an isolated environment with several
-deliberately vulnerable machines, at the end of this module your hacking
-environment will be setup and ready to use
-
 ## Activity
 
 ### Get and install the lab
