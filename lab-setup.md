@@ -10,27 +10,44 @@ environment will be setup and ready to use
 
 ## Activity
 
-- download lab
-- install virtualbox
-- add machines to virtualbox
-- setup host only network
-- start machines
-- login to kali
-- terminal - verify setup
+### Get and install the lab
+To setup the lab you will need Virtualbox and the Virtualbox appliance that I have built, these will be distributed during camp via USBs.
+Copy the files to your computer so that others can use the USB. These USBs are the cheapest I could find, so they are slow, allow 20-30 minutes to copy the files.
 
+Install VirtualBox, then import the appliance with File > Import Appliance...
 
-### Host only network setup
+You should see three new machines:
+- Kali (Linux distribution for pen-testing/evil)
+- Metasploitable2 (Linux based machine with many vulnerabilities)
+- Metasploitable3 (Windows server 2008 based machine with many vulnerabilities)
 
-setup a
+If you get errors about virtualbox extensions when starting these machines, you may need to disable the USB Controllers on these machine. To do this:
+1 open the machines settings
+2 click on ports
+3 click on the USB tab
+4 make sure Enable USB controller is unchecked
 
-run `ifconfig` on each machine to get their ip addresses - note these down
+### Start machines and verify setup
 
-### Verify your setup
-Confirm your isolated network is isolated use nmap to ping, the results should be:
-192.168.99.1 - the virtual box adapter
-192.168.99.6 - virtualbox dhcp server
-one ip address for each vulnerable machine and kali
-`nmap -sP 192.168.99.*`
+Start all three machines, the order is not important. Once started you will see a windows login screen, a terminal based login, and a GUI based login for Kali. We will use the kali box for everything in this lab, there should be no need to use the other machines.
+
+**The login for kali is username: root, password toor**
+
+We need to make sure that all machines are connected to the same virtual network. to do this we will run a ping sweep with nmap but first we will find out our own ip address.
+
+open a terminal on kali and run:
+`ifconfig`
+
+you should see an ip address like: 192.168.99.something
+
+next run:
+
+`nmap -sP 192.168.99.100-255`
+
+This will ping all ips between 192.168.99.100 and 192.168.99.255
+There should be three IPs, one of them should be yours, the other two are our victims.
+
+This is our first piece of reconnaissance **note these IP addresses down, we will need them later.**
 
 ## Extensions
 
