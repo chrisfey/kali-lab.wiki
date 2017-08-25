@@ -1,7 +1,7 @@
 # Elastic search steal files with directory traversal
 
 ## Pre requisites
-[Intro to Nmap and Metasploit](intro-nmap-metasploit)
+[Metasploit](metasploit)
 
 ## Intro
 A directory traversal attack allows an attacker to access files outside of a web
