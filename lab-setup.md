@@ -22,10 +22,10 @@ You should see three new machines:
 - Metasploitable3 (Windows server 2008 based machine with many vulnerabilities)
 
 If you get errors about virtualbox extensions when starting these machines, you may need to disable the USB Controllers on these machine. To do this:
-1 open the machines settings
-2 click on ports
-3 click on the USB tab
-4 make sure Enable USB controller is unchecked
+1. open the machines settings
+2. click on ports
+3. click on the USB tab
+4. make sure Enable USB controller is unchecked
 
 ### Start machines and verify setup
 
