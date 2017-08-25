@@ -1,6 +1,7 @@
 # Crack Windows password hashes (SAM files) with John the ripper
 
 ## Pre requisites
+[Windows privilege escalation](windows-privilege-escalation)
 
 ## Intro
 
