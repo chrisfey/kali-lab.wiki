@@ -46,4 +46,4 @@ This is our first piece of reconnaissance **note these IP addresses down, we wil
 
 ## Extensions
 
-[Intro to Nmap and Metasploit](intro-nmap-metasploit)
+[Nmap port scanning and banner grabbing](nmap)
