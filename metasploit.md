@@ -18,12 +18,19 @@ Then run msfconsole to start metasploit:
 
 ### Creating a workspace
 You can view workspaces with:
+
 `workspace`
+
 Add one with:
+
 `workspace -- add zuhlke-lab`
+
 and switch to it with:
+
 `workspace zuhlke-lab`
+
 You can get help at anytime by typing `help` or by adding `--help to any command 
+
 `workspace --help`
 
 ### Import our Nmap scan results
