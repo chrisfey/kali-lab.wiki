@@ -42,8 +42,9 @@ We can now query our database for hosts or services for example:
 
 `services -c name,info,port -S ftp`
 
--c        : filters which columns will be displayed
--S Linux  : search for the word Linux
+`-c`        : filters which columns will be displayed
+
+`-S Linux`  : search for the word Linux
 
 ## Extensions
 
