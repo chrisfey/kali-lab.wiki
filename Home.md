@@ -12,7 +12,9 @@ can be chained together.
 Before you start you should have completed the [lab setup](lab-setup)
 
 The first module you should start with is
-[Intro to Nmap + Metasploit](intro-nmap-metasploit), you will see at the
+[Nmap port scanning and banner grabbing
+](nmap-port-scanning-and-banner-grabbing
+), you will see at the
 bottom that there are several modules you can move on to after this in
 the extensions section
 
