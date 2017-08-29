@@ -7,35 +7,35 @@ Make sure you have completed [Nmap port scanning and banner grabbing](Nmap-port-
 
 ## Activity
 
-metasploit setup and database
-=============================
+### metasploit setup and database
+Metasploit uses a database to make searching for exploits faster, it will also store your workspaces
 `service postgresql start`
 The database will store everything we discover or import during our session
-ie hosts, ports, stolen files etc
+ie hosts, ports, stolen files etc. Initalise it with:
 `msfdb init`
+Then run msfconsole to start metasploit:
 `msfconsole`
-starts metasploit
 
+### Creating a workspace
+You can view workspaces with:
 `workspace`
-`workspace --add zuhlke-lab`
+Add one with:
+`workspace -- add zuhlke-lab`
+and switch to it with:
 `workspace zuhlke-lab`
+You can get help at anytime by typing `help` or by adding `--help to any command 
 `workspace --help`
-Create a workspace for our work
+
+### Import our Nmap scan results
 `db_import nmap-results.xml`
-import the nmap scans we did earlier
+
+We can now query our database for hosts or services for example:
+
 `hosts -c address,os_name -S Linux`
-list the hosts
--c        : filters which columns will be displayed
--S Linux  : search for the word Linux
-`set RHOSTS 192.168.99.100`
-`hosts -R`
-
-
-services
 `services -c name,info,port -S ftp`
 
-the -R switch will also work
-
+-c        : filters which columns will be displayed
+-S Linux  : search for the word Linux
 
 ## Extensions
 
