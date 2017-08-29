@@ -32,6 +32,7 @@ You can get help at anytime by typing `help` or by adding `--help to any command
 We can now query our database for hosts or services for example:
 
 `hosts -c address,os_name -S Linux`
+
 `services -c name,info,port -S ftp`
 
 -c        : filters which columns will be displayed
