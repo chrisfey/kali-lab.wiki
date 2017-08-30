@@ -3,6 +3,7 @@
 ## Pre requisites
 [Metasploit](metasploit)
 ## Intro
+This exploits a vulnerability that runs before the user gets authenticated and allows arbitrary command execution giving us a root shell.
 
 ## Activity
 
