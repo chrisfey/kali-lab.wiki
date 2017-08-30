@@ -8,12 +8,12 @@ Make sure you have completed [Nmap port scanning and banner grabbing](Nmap-port-
 ## Activity
 
 ### metasploit setup and database
-Metasploit uses a database to make searching for exploits faster, it will also store your workspaces
-`service postgresql start`
+Metasploit uses a database to make searching for exploits faster, it will also store your workspaces.
 The database will store everything we discover or import during our session
-ie hosts, ports, stolen files etc. Initalise it with:
+ie hosts, ports, stolen files etc. Start it, initialise it and open the Metaspoilt console with:
+
+`service postgresql start`
 `msfdb init`
-Then run msfconsole to start metasploit:
 `msfconsole`
 
 ### Creating a workspace
