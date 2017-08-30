@@ -18,12 +18,15 @@ Nmap can be extended with scripts which can check for vulnerabilities and has ev
 
 We will run the following command with options displayed below:
 
-`nmap -sS -sV -O -oX nmap-results.xml VICTIM_IP_1 VICITM_IP_2` 
+`nmap -sS -sV -O -p0-9500 -T5 -oX nmap-results.xml VICTIM_IP_1 VICITM_IP_2` 
 
 - `-sS`                   : SYN scanning (Sends only the first part of the TCP handshake)
 - `-sV`                   : Gets banners from each service and tries to determine the service and version
 - `-O`                    : OS detection, attempts to fingerprint the OS and guesses the operating system with a confidence value
+- `-p0-9500` : ports 0 - 9500
+- `-T5` : run at full speed
 - `-oX nmap-results.xml`  : store the scan results in a file we will import to Metasploit later
+
 
 Once this command finishes (takes a minute) you will see a list of service running on each machine, the port numbers and versions. You will also see a summary of the host with a guess of the operating system.
 
