@@ -13,6 +13,7 @@ but if we can crack them we will be able to authenticate as any user.
 ## Activity
 
     use post/linux/gather/hashdump
+    info
     options
     set SESSION 1
     exploit
