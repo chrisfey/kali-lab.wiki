@@ -54,3 +54,4 @@ We can now query our database for hosts or services for example:
 
 [Samba usermap remote command execution](samba-usermap-remote-command-ex)
 
+[Postgres remote code excecution](postgres-remote-code-execution)
