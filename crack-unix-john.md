@@ -7,10 +7,15 @@
 We will be using 'John the Ripper password cracker' to crack our stolen hashes.
 
 ## Activity
-In the msfconsole type `loot` to find out the file paths of our stolen hashes
-Open another terminal and type john to see the options john excepts.
+In the msfconsole type `loot` to find out the file paths of our stolen hashes, then  open another terminal and type `john` to see the options john excepts.
 
-We're just going to use the default settings so type:
+We're just going to use the default settings, these will auto detect the type of hash then try three modes:
+
+1. single crack - just tries using the username as the password
+2. wordlist - uses a default wordlist to crack passwords
+3. incremental - a brute force attack
+
+To try it out:
 
 `john the-file-path-to-your-unshadowed-passwords.txt`
 
