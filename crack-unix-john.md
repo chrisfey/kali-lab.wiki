@@ -11,8 +11,8 @@ In the msfconsole type `loot` to find out the file paths of our stolen hashes, t
 
 We're just going to use the default settings, these will auto detect the type of hash then try three modes:
 
-1. single crack - just tries using the username as the password
-2. wordlist - uses a default wordlist to crack passwords
+1. single crack - uses GECOS fields as the password (firstname lastname username etc) and applies some mangling, replace i with 1 for example
+2. wordlist - uses a default wordlist to crack passwords + mangling rules
 3. incremental - a brute force attack
 
 To try it out:
