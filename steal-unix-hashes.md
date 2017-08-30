@@ -6,12 +6,11 @@
 ## Intro
 Using the shell we established in the previous module we will run a post
 exploitation module. Unix stores passwords for all users in the /etc/shadow file
-This module accepts a session and uses it to grabs the hashes and store them in
-metasploits 'loot' which we can later access. Hashes themselves are not useful,
+This module accepts a session and uses it to grab the hashes and store them in
+Metasploits 'loot' which we can later access. Hashes themselves are not useful,
 but if we can crack them we will be able to authenticate as any user.
 
 ## Activity
-
 
     use post/linux/gather/hashdump
     options
@@ -19,6 +18,10 @@ but if we can crack them we will be able to authenticate as any user.
     exploit
     loot
 
+You should have some loot with descriptions:
+- Linux Unshadowed Password File
+- Linux Passwd File
+- Linux Password Shadow File
 
 ## Extensions
 
