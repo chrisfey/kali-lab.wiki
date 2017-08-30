@@ -4,8 +4,22 @@
 [Steal unix hashes](steal-unix-hashes)
 
 ## Intro
+We will be using 'John the Ripper password cracker' to crack our stolen hashes.
 
 ## Activity
-Exit msfconsole
-    exit
+In the msfconsole type `loot` to find out the file paths of our stolen hashes
+Open another terminal and type john to see the options john excepts.
+
+We're just going to use the default settings so type:
+
+`john the-file-path-to-your-unshadowed-passwords.txt`
+
+You can hit enter to view progress, you'll get something like:
+
+`6g 0:01:08:34 74% 2/3 0.02284g/s 2784p/s 97648c/s 269491C/s day?..Hal?`
+
+The first part 6g means 6 passwords have been guessed, you can stop at any point and see the passwords by hitting ctrl-c then:
+
+`john the-file-path-to-your-unshadowed-passwords.txt --show`
+
 ## Extensions
