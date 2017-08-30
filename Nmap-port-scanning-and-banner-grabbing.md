@@ -27,6 +27,8 @@ We will run the following command with options displayed below:
 
 Once this command finishes (takes a minute) you will see a list of service running on each machine, the port numbers and versions. You will also see a summary of the host with a guess of the operating system.
 
+You can hit enter while the scan is running to view progress
+
 We will now refer to our victims as VICTIM_WINDOWS and VICITM_LINUX
 
 ## Extensions
