@@ -4,6 +4,7 @@
 [Metasploit](metasploit)
 
 ## Intro
+This module will explain how to search for and use exploits
 
 ## Activity
 
