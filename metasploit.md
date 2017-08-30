@@ -23,13 +23,13 @@ You can view workspaces with:
 
 Add one with:
 
-`workspace -- add zuhlke-lab`
+`workspace --add zuhlke-lab`
 
 and switch to it with:
 
 `workspace zuhlke-lab`
 
-You can get help at anytime by typing `help` or by adding `--help to any command 
+You can get help at anytime by typing `help` or by adding `--help` to any command 
 
 `workspace --help`
 
