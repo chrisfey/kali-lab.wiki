@@ -3,8 +3,9 @@
 [Metasploit](metasploit)
 
 ## Intro
-This is the exploited developed by the NSA responsible for [WannaCry](https://en.wikipedia.org/wiki/WannaCry_ransomware_attack) and [Petya 2017 cyberattacks on Ukraine](https://en.wikipedia.org/wiki/2017_cyberattacks_on_Ukraine)
-https://en.wikipedia.org/wiki/EternalBlue
+[ETERNALBLUE](https://en.wikipedia.org/wiki/EternalBlue) is the exploited developed by the NSA responsible for [WannaCry](https://en.wikipedia.org/wiki/WannaCry_ransomware_attack) and [Petya 2017 cyberattacks on Ukraine](https://en.wikipedia.org/wiki/2017_cyberattacks_on_Ukraine)
+
+
 
 ## Activity
 
