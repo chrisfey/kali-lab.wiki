@@ -13,7 +13,9 @@ The database will store everything we discover or import during our session
 ie hosts, ports, stolen files etc. Start it, initialise it and open the Metaspoilt console with:
 
 `service postgresql start`
+
 `msfdb init`
+
 `msfconsole`
 
 ### Creating a workspace
